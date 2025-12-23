@@ -61,6 +61,8 @@ public class TextFileService {
 			list.add(player);
 		}
 		
+		reader.close();
+		
 		return list;
 		
 	}
