@@ -1,0 +1,28 @@
+table{
+
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#heading{
+
+    color: blueviolet;
+}
+
+.centerText{
+
+    text-align: center;
+}
+
+ol>li{
+
+    display: inline;
+    font-size: 1.2em;
+    border: 1px solid magenta;
+    border-radius: 10px;
+    margin: 15px;
+}
+
+ul>li{
+    font-size: 0.8em;
+}
