@@ -47,22 +47,22 @@ public class Player {
 	}
 	
 	
-	@Override
-	public int hashCode() {
-		return Objects.hash(dateOfBirth, jerseyNumber, playerName, playerNumber);
-	}
-	@Override
-	public boolean equals(Object obj) {
-		if (this == obj)
-			return true;
-		if (obj == null)
-			return false;
-		if (getClass() != obj.getClass())
-			return false;
-		Player other = (Player) obj;
-		return Objects.equals(dateOfBirth, other.dateOfBirth) && jerseyNumber == other.jerseyNumber
-				&& Objects.equals(playerName, other.playerName) && playerNumber == other.playerNumber;
-	}
+//	@Override
+//	public int hashCode() {
+//		return Objects.hash(dateOfBirth, jerseyNumber, playerName, playerNumber);
+//	}
+//	@Override
+//	public boolean equals(Object obj) {
+//		if (this == obj)
+//			return true;
+//		if (obj == null)
+//			return false;
+//		if (getClass() != obj.getClass())
+//			return false;
+//		Player other = (Player) obj;
+//		return Objects.equals(dateOfBirth, other.dateOfBirth) && jerseyNumber == other.jerseyNumber
+//				&& Objects.equals(playerName, other.playerName) && playerNumber == other.playerNumber;
+//	}
 	@Override
 	public String toString() {
 
